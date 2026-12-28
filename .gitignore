@@ -1,2 +1,5 @@
-downloads/*.dmg
+public/downloads/*.dmg
 .DS_Store
+node_modules/
+dist/
+*.local

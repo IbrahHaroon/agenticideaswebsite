@@ -1,11 +1,33 @@
 # Agentic Ideas website
 
-Serve this directory with `python3 -m http.server 4173 --bind 127.0.0.1` and open http://127.0.0.1:4173. No build step or runtime dependencies are required.
+The landing page runs on React 19, TypeScript and Vite. Use Node.js 22.12+ and npm.
 
-The hero uses a static canvas drawing at the viewport resolution. The Design menu and swatches remember the selected style in local storage and show the corresponding desktop screenshot in assets/.
+## Run locally
 
-## Distribution
+```sh
+npm ci
+npm run dev
+```
 
-The local Apple Silicon installer is intentionally ignored by Git because it exceeds GitHub's 100 MiB file limit. For a fresh checkout, copy the verified release to `downloads/Agentic-Ideas-0.1.0-arm64.dmg` before serving, or set the download link in index.html to a hosted release asset. Update the version and availability text in the download dialog when changing builds.
+Open the Local URL printed by Vite. The development server refreshes as you edit files in `src/`. Stop it with Ctrl+C. `npm start` also runs the development server.
 
-The current local installer predates the four canvas designs and the Rust engine. Confirm public access to the linked desktop repository and review the installer before publishing.
+## Build and preview
+
+```sh
+npm run build
+npm run preview
+```
+
+The build type-checks the project and generates a static site in `dist/`. The preview serves the last build. Run `npm run typecheck` for a standalone check or `npm run format` to apply Prettier.
+
+## Project structure
+
+- `src/App.tsx` composes the page and manages the active dialog.
+- `src/Header.tsx` handles responsive navigation.
+- `src/Design.tsx` manages the selected design, local storage and canvas resizing. `src/artwork.ts` draws the backgrounds.
+- `src/Dialog.tsx` handles downloads and screenshot zoom.
+- `public/assets/` contains the app screenshots and site icon.
+
+## Desktop installer
+
+The website runs without the desktop application. Without an installer it links to the source instructions. To enable the local download, put the verified installer at `public/downloads/Agentic-Ideas-0.1.0-arm64.dmg`. This file is ignored by Git. Vite copies everything in `public/` into the production build, so check the installer before publishing. The local unsigned build predates the Rust engine and the four designs.
