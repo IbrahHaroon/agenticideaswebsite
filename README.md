@@ -26,8 +26,10 @@ The build type-checks the project and generates a static site in `dist/`. The pr
 - `src/Header.tsx` handles responsive navigation.
 - `src/Design.tsx` manages the selected design, local storage and canvas resizing. `src/artwork.ts` draws the backgrounds.
 - `src/Dialog.tsx` handles downloads and screenshot zoom.
-- `public/assets/` contains the app screenshots and site icon.
+- `static/assets/` contains the app screenshots and site icon.
 
-## Desktop installer
+## Documentation
 
-The website runs without the desktop application. Without an installer it links to the source instructions. To enable the local download, put the verified installer at `public/downloads/Agentic-Ideas-0.1.0-arm64.dmg`. This file is ignored by Git. Vite copies everything in `public/` into the production build, so check the installer before publishing. The local unsigned build predates the Rust engine and the four designs.
+The guide at `/docs/` lives in `src/Documentation.tsx`. To publish a build update, prepend an entry to `updates` in `src/updates.ts`. Use a unique title, an ISO date (YYYY-MM-DD) and one or more sections. Put optional screenshots in `static/assets/` and reference them as `/assets/filename.png` with descriptive alt text. Preview at `/docs/#build-updates`.
+
+Both Download buttons link to the updates through a development notice. Vite serves and copies only `static/` as its public directory, keeping older local installers in `public/downloads/` outside the build.

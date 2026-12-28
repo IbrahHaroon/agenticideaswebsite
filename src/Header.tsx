@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-export function Header() {
+export function Header({ page }: { page: 'home' | 'docs' | 'policy' }) {
   const [open, setOpen] = useState(false)
   const menu = useRef<HTMLButtonElement>(null)
   useEffect(() => {
@@ -24,8 +24,8 @@ export function Header() {
 
   return (
     <header>
-      <a className="brand" href="#overview">
-        <img width="34" height="34" src="assets/mark.svg" alt="" />
+      <a className="brand" href="/#overview">
+        <img width="34" height="34" src="/assets/mark.svg" alt="" />
         Agentic Ideas
       </a>
       <a className="github" href="https://github.com/IbrahHaroon/agenticideas">
@@ -49,11 +49,13 @@ export function Header() {
         <span></span>
       </button>
       <nav aria-label="Main" id="nav">
-        <a href="#overview" aria-current="page">
+        <a href="/#overview" aria-current={page === 'home' ? 'page' : undefined}>
           Overview
         </a>
-        <a href="#features">Features</a>
-        <a href="#docs">Documentation</a>
+        <a href="/#features">Features</a>
+        <a href="/docs/" aria-current={page === 'docs' ? 'page' : undefined}>
+          Documentation
+        </a>
       </nav>
     </header>
   )
