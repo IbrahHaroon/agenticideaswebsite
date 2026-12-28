@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic Ideas — A desktop canvas for building software</title>
+  <meta name="description" content="Direct a team of software agents on a visual canvas. Keep creative decisions and project files on your Mac.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<main>
+  <section class="hero" id="overview" aria-labelledby="title">
+    <canvas aria-hidden="true"></canvas>
+    <header>
+      <a class="brand" href="#overview"><img width="34" height="34" src="assets/mark.svg" alt="">Agentic Ideas</a>
+      <a class="github" href="https://github.com/IbrahHaroon/agenticideas">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.2c-3.23.7-3.91-1.38-3.91-1.38-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.19-3.13-.12-.29-.52-1.47.11-3.08 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.63 1.61.23 2.79.11 3.08.74.82 1.19 1.86 1.19 3.13 0 4.46-2.71 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.24c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      <nav aria-label="Main" id="nav">
+        <a href="#overview" aria-current="page">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#docs">Documentation</a>
+      </nav>
+    </header>
+    <div class="intro">
+      <h1 id="title">Agentic Ideas</h1>
+      <p>A desktop canvas for creatives. Agents handle the technical<br> work and pause when a decision belongs to you.</p>
+      <div class="actions">
+        <button class="button primary" data-download>
+          <svg class="filled" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.1 1c.1 1.4-.5 2.7-1.4 3.7-.9 1-2.2 1.7-3.6 1.6-.1-1.4.5-2.7 1.4-3.6.9-1 2.4-1.7 3.6-1.7Zm3.8 16.4c-.5 1.2-.9 1.9-1.5 2.8-1 1.5-2 2.9-3.6 2.9-1.4 0-1.9-.9-3.8-.9s-2.5.9-3.8.9c-1.5 0-2.6-1.5-3.7-3.1-2.9-4.4-3.2-9.6-.9-11.9 1.2-1.3 2.7-1.9 4.2-1.9 1.6 0 3.1 1.1 4.2 1.1 1 0 2.9-1.3 4.9-1.1 1 .1 2.8.4 4.1 2.3-3.7 2.2-3.8 7 .0 8.9Z"/></svg>
+          Download for macOS
+        </button>
+        <a class="button" href="#docs"><svg aria-hidden="true"><use href="#book"/></svg>Documentation</a>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="picker" role="group" aria-label="Canvas design">
+        <button aria-label="Halftone" aria-pressed="true"></button>
+        <button aria-label="Dither" aria-pressed="false"></button>
+        <button aria-label="Grain" aria-pressed="false"></button>
+        <button aria-label="Metal" aria-pressed="false"></button>
+        <label class="design">Design<select aria-label="Design"></select></label>
+      </div>
+      <a href="#features" aria-label="Scroll to explore"><span>Scroll to explore</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </section>
+  <section id="features" class="wrap">
+    <div class="split">
+      <h2>Your idea is<br>the center.</h2>
+      <p>Type “artist portfolio website” and it becomes the center of a zoomable canvas. Your designs and decisions sit on the left. On the right, four agents set up the project in a folder on your Mac.</p>
+    </div>
+    <button class="preview" aria-label="Enlarge desktop screenshot">
+      <img loading="lazy" src="assets/halftone.png" alt="A portfolio website project with connected agent tasks in Agentic Ideas">
+      <svg aria-hidden="true"><use href="#arrow"/></svg>
+    </button>
+  </section>
+  <section id="docs" class="wrap split">
+    <div><h2>Documentation</h2><a class="guide" href="https://github.com/IbrahHaroon/agenticideas#readme">Full guide on GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    <div>
+      <details open><summary>Start a project</summary><p>Press ⌘N and choose Build. Describe what you want to make, then add sketches or reference files under Your uploads. Drag a file onto an agent to hand it over.</p></details>
+      <details><summary>Choose a project mode</summary><p>Use Notes to capture thoughts and Research to collect links and findings. Turn a note into a Build project when you’re ready for the agents to work on it.</p></details>
+      <details><summary>Review the files</summary><p>Open Files to inspect changes, edit code or use the terminal. Each change, command and decision is logged under your name or the responsible agent. Your Build projects live in <code>~/Agentic Ideas/</code> on your Mac.</p></details>
+      <details><summary>How do the agents work?</summary><p>Agentic Ideas is in active development. Lead, Front end, Back end and Hosting follow a fixed plan. No live AI model is connected. When an agent needs a design or a technical decision, that task waits for your answer.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><a class="brand" href="#overview"><img width="30" height="30" src="assets/mark.svg" alt="">Agentic Ideas</a><button data-download>Download <svg aria-hidden="true"><use href="#down"/></svg></button></footer>
+<dialog id="download" aria-labelledby="download-title">
+  <button class="close" aria-label="Close"><svg><use href="#close"/></svg></button>
+  <h2 id="download-title">Agentic Ideas for Mac</h2>
+  <p>Version 0.1.0 for Apple Silicon is an earlier, unsigned build. It predates the Rust engine and the canvas designs shown here. For the current experience, <a href="https://github.com/IbrahHaroon/agenticideas#run-it-from-source">build from source</a>.</p>
+  <a class="button primary" href="downloads/Agentic-Ideas-0.1.0-arm64.dmg" download><svg aria-hidden="true"><use href="#down"/></svg>Download DMG (115 MB)</a>
+</dialog>
+<dialog id="zoom" aria-label="Desktop preview"><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button><img alt="Portfolio project and agent tasks on the desktop canvas"></dialog>
+</body>
+</html>
