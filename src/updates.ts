@@ -7,6 +7,48 @@ type Update = {
 
 export const updates: Update[] = [
   {
+    date: '2026-12-29',
+    title: 'Running and fixing code in Files',
+    sections: [
+      {
+        heading: 'Choosing Python for the tour',
+        text: 'How many tickets are left for each North Pier show? We added tickets.py to the band’s project to find out. Files detected Python 3.9 on the Mac and highlighted the code. We opened the Python menu and created a virtual environment so this project could keep its packages separate. The menu shows the commands before you install anything.',
+        image: {
+          src: '/assets/ai-setup.png',
+          alt: 'Python menu above tickets.py showing the installed interpreter, Create environment and Install Python packages',
+        },
+      },
+      {
+        heading: 'From a traceback to line 12',
+        text: 'Run saves your files and opens the output below the editor. Our first run stopped with a NameError. The loop called the number of tickets sold “sold”, but the subtraction used “sales”. We clicked “Go to line 12 of tickets.py” to jump straight to the typo.',
+        image: {
+          src: '/assets/ai-error.png',
+          alt: 'Run tab showing the undefined name sales and a button to jump to line 12 of tickets.py',
+        },
+      },
+      {
+        heading: 'Checking the fix',
+        text: 'We changed “sales” to “sold” and ran the file again. The old traceback cleared, and the new output showed 36 tickets left in Brooklyn, a sold-out Boston show and 72 tickets left in Portland. While a program is running, Run changes to Stop. If it asks a question, you can type your answer in the Run tab.',
+        image: {
+          src: '/assets/ai-tickets.png',
+          alt: 'Corrected Python loop and finished ticket report for Brooklyn, Boston and Portland in the Run tab',
+        },
+      },
+      {
+        heading: 'Running JavaScript and asking for an edit',
+        text: 'Files also detects Node.js and lists scripts from package.json in the Run menu. A separate Run agent button lets you ask Front end for a small JavaScript change with AI connected. For now, it handles numeric constants and simple arithmetic functions in the site folder. History shows the edits and check results. We ran the ticket example ourselves with AI disconnected.',
+      },
+      {
+        heading: 'Returning to an open question',
+        text: 'On the canvas, you can resize cards and close a request while you check the code. Closing a request leaves the decision open. Select “Human input required” beside the idea to return to it with your choices intact.',
+      },
+      {
+        heading: 'A browser version in development',
+        text: 'On a separate branch, we’re testing a local Docker setup that opens Agentic Ideas in a browser. Docker volumes keep the project files and activity log between sessions. The screenshots above show the desktop build.',
+      },
+    ],
+  },
+  {
     date: '2026-12-28',
     title: 'From a blank page to a shared plan',
     sections: [

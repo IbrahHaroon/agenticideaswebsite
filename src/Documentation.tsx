@@ -38,12 +38,21 @@ function HowToUse() {
           </p>
         </details>
         <details>
+          <summary>Run a file in the IDE</summary>
+          <p>
+            Open a Python or JavaScript file in Files. Select the language button to check the
+            installed version or set up packages. For Python, you can choose or create a project
+            environment. Click Run or press ⌘ Enter to save and start the file. Read the output in
+            the Run tab, follow a line link to fix an error, or click Stop to end a running program.
+          </p>
+        </details>
+        <details>
           <summary>How do the agents work?</summary>
           <p>
             The development build uses a preset plan by default. When running from source, you can
             connect an Anthropic key to have Claude suggest how to divide the work. Lead, Front end,
-            Back end and Hosting still follow fixed steps. When an agent needs a design or a
-            technical decision, that task waits for your answer.
+            Back end and Hosting follow fixed steps during project setup. When an agent needs a
+            design or a technical decision, that task waits for your answer.
           </p>
         </details>
       </div>
